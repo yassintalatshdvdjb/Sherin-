@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#4b001b">
+<title>إلى Sherin ❤️</title>
+<style>
+:root{--wine:#3d0018;--red:#9d123f;--pink:#ff8eae;--cream:#fff0f4}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;color:var(--cream);font-family:Tahoma,Arial,sans-serif;background:radial-gradient(ellipse at 50% 25%,#9d174a 0,#5a0828 42%,#21000e 100%);overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.15;background-image:radial-gradient(#ffc4d4 1px,transparent 1px);background-size:23px 23px}
+main{width:min(92%,470px);margin:0 auto;padding:28px 0 50px;text-align:center;position:relative;z-index:1}
+.small{letter-spacing:3px;color:#ffc2d2;font-size:12px;margin-top:12px}
+h1{font-size:32px;margin:12px 0 5px}
+.sub{color:#ffd4df;font-size:14px;line-height:1.9}
+.heart-wrap{margin:24px auto 18px;position:relative;width:230px;height:210px;display:grid;place-items:center}
+.heart{width:145px;height:145px;background:linear-gradient(145deg,#ff789f,#bd164e 65%,#79052e);transform:rotate(-45deg);border-radius:18px;position:relative;box-shadow:0 14px 45px #18000c99, inset 5px 5px 18px #ffd0dc55;animation:pulse 1.8s infinite}
+.heart:before,.heart:after{content:"";position:absolute;width:145px;height:145px;border-radius:50%;background:inherit}
+.heart:before{top:-72px;left:0}.heart:after{left:72px;top:0}
+.heart-content{position:absolute;z-index:2;inset:0;display:grid;place-content:center;gap:5px;text-shadow:0 2px 6px #56001e}
+.initial{font-size:36px;font-weight:bold}.heart-label{font-size:13px}
+@keyframes pulse{0%,100%{scale:1}50%{scale:1.07}}
+.panel{background:#ffffff12;border:1px solid #ffc4d333;border-radius:22px;padding:20px 18px;margin:16px 0;box-shadow:0 12px 35px #16000b44;backdrop-filter:blur(8px)}
+.panel h2{font-size:20px;margin:0 0 12px;color:#ffd3df}
+.message{line-height:2;font-size:16px;white-space:pre-line}
+button{border:0;border-radius:30px;padding:13px 24px;background:linear-gradient(90deg,#ff9db8,#ff6b98);color:#51001e;font-weight:bold;font-size:15px;margin:8px 4px;cursor:pointer;box-shadow:0 7px 20px #17000b55;transition:transform .15s ease}
+button:active{transform:scale(.96)}
+button.secondary{background:#ffffff18;color:#fff0f4;border:1px solid #ffd3df55}
+.hidden{display:none}
+.note{font-size:12px;color:#ffc2d2;margin-top:24px}
+.float{position:fixed;top:-30px;color:#ff9ab7;opacity:.65;animation:fall linear infinite;z-index:0;pointer-events:none;user-select:none}
+@keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}
+footer{font-size:12px;color:#e8a9bc;margin-top:24px}
+
+.password-screen{position:fixed;inset:0;z-index:10;display:grid;place-items:center;padding:22px;background:radial-gradient(ellipse at 50% 25%,#9d174a 0,#5a0828 48%,#21000e 100%);transition:opacity .4s ease}
+.password-card{width:min(100%,390px);padding:28px 22px;border:1px solid #ffc4d355;border-radius:24px;background:#ffffff12;backdrop-filter:blur(10px);text-align:center;box-shadow:0 16px 45px #16000b77}
+.password-card input{width:100%;padding:14px;border-radius:14px;border:1px solid #ffd3df88;background:#fff8fa;color:#4b001b;font-size:18px;text-align:center;outline:none;margin:12px 0}
+.error{min-height:20px;color:#ffd0dc;font-size:13px}
+.shake{animation:shake .35s ease}
+@keyframes shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-8px)}75%{transform:translateX(8px)}}
+
+.gallery{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}
+.photo-card{margin:0;background:#ffffff12;border:1px solid #ffc4d344;border-radius:16px;overflow:hidden}
+.photo-card img{display:block;width:100%;height:190px;object-fit:cover;object-position:center top}
+.photo-card figcaption{padding:10px 5px;font-size:13px;color:#ffe1e9}
+@media(max-width:360px){.gallery{grid-template-columns:1fr}.photo-card img{height:auto;max-height:340px;object-fit:contain}}
+</style>
+</head>
+<body>
+
+<div id="passwordScreen" class="password-screen">
+  <div class="password-card" id="passwordCard">
+    <div style="font-size:42px">🔐❤️</div>
+    <div class="small">A PRIVATE SURPRISE</div>
+    <h1 style="font-size:25px">المفاجأة مستنياكي يا Sherin</h1>
+    <p class="sub">اكتبي كلمة السر عشان تفتحي رسالتك</p>
+    <input id="passwordInput" type="password" placeholder="كلمة السر" autocomplete="off">
+    <button id="unlockButton">افتحي المفاجأة ❤️</button>
+    <div id="passwordError" class="error" aria-live="polite"></div>
+  </div>
+</div>
+
+<main>
+  <div class="small">A LITTLE SURPRISE FOR YOU</div>
+  <h1>إلى Sherin ❤️</h1>
+  <div class="sub">فيه رسالة صغيرة مستنياكي...</div>
+  <div class="heart-wrap">
+    <div class="heart"></div>
+    <div class="heart-content">
+      <div class="initial">S ♡ Y</div>
+      <div class="heart-label">Sherin &amp; Yassin</div>
+    </div>
+  </div>
+  <button id="open">افتحي المفاجأة ❤️</button>
+
+  <section id="inside" class="hidden">
+    <div class="panel">
+      <div class="small">OUR STORY BEGINS</div>
+      <h2>بدايتنا كانت يوم ❤️</h2>
+      <div style="font-size:30px;font-weight:bold;color:#ffd3df;direction:ltr;margin:12px 0">15 / 09 / 2026</div>
+      <div class="message">ومن اليوم ده بدأت حكاية ليها مكانة خاصة ✨</div>
+      <div style="margin-top:16px;color:#ffd3df">عدّى على بدايتنا</div>
+      <div id="days" style="font-size:34px;font-weight:bold;margin:8px 0;color:#ff9db8">...</div>
+      <div style="font-size:13px;color:#ffd3df">يوم ❤️</div>
+    </div>
+
+    <div class="panel">
+      <h2>رسالة من Yassin لـ Sherin 💌</h2>
+      <div class="message">شيرين،
+حبيت أعملك حاجة مختلفة وبسيطة مخصوص ليكي.
+وجودك بيخلّي للحاجات العادية معنى أحلى،
+وأتمنى دايمًا تشوفي قد إيه إنتِ شخص مميز.
+
+من Yassin ❤️</div>
+    </div>
+
+    <div class="panel">
+      <h2>حاجة صغيرة عايز أقولها</h2>
+      <div class="message">مش لازم تكون مناسبة كبيرة عشان أقولك إنك تستاهلي كل الكلام الحلو.
+أتمنى يومك يكون جميل، وتفضلي دايمًا مبسوطة ✨</div>
+    </div>
+
+    <button id="more">اضغطي هنا كمان 💗</button>
+
+    <div id="last" class="panel hidden">
+      <h2>For Sherin 🌹</h2>
+      <div class="message">You are special.
+With love,
+Yassin ❤️</div>
+      <div style="font-size:30px;margin-top:12px">🌹 💗 🌹</div>
+    </div>
+  </section>
+
+  <div class="panel">
+    <h2>صور وذكريات ❤️</h2>
+    <div class="gallery">
+      <figure class="photo-card">
+        <!-- استبدل src برابط الصورة أو كود base64 الخاص بك -->
+        <img src="https://via.placeholder.com/300x380/9d174a/fff0f4?text=Sherin+%26+Yassin+1" alt="ذكرى جميلة 1">
+        <figcaption>أحلى ذكرى ✨</figcaption>
+      </figure>
+      <figure class="photo-card">
+        <img src="https://via.placeholder.com/300x380/bd164e/fff0f4?text=Sherin+%26+Yassin+2" alt="ذكرى جميلة 2">
+        <figcaption>دايمًا سوا ❤️</figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <footer>Made with ❤️ by Yassin</footer>
+</main>
+
+<script>
+// كلمة السر المقبولة (يمكنك تعديلها أو الإضافة عليها)
+const acceptedPasswords = ["15092026", "15/09/2026", "1509", "sherin"];
+
+const passwordScreen = document.getElementById("passwordScreen");
+const passwordCard = document.getElementById("passwordCard");
+const passwordInput = document.getElementById("passwordInput");
+const unlockButton = document.getElementById("unlockButton");
+const passwordError = document.getElementById("passwordError");
+
+function checkPassword() {
+  const val = passwordInput.value.trim().toLowerCase();
+  if (acceptedPasswords.includes(val)) {
+    passwordScreen.style.opacity = "0";
+    setTimeout(() => passwordScreen.classList.add("hidden"), 400);
+    passwordError.textContent = "";
+  } else {
+    passwordError.textContent = "كلمة السر غير صحيحة، حاولي تاني ❤️";
+    passwordCard.classList.remove("shake");
+    void passwordCard.offsetWidth;
+    passwordCard.classList.add("shake");
+    passwordInput.value = "";
+    passwordInput.focus();
+  }
+}
+
+unlockButton.addEventListener("click", checkPassword);
+passwordInput.addEventListener("keydown", (e) => {
+  if (e.key === "Enter") checkPassword();
+});
+
+// حساب عدد الأيام منذ 15 / 09 / 2026
+function updateDays() {
+  const start = new Date(2026, 8, 15); // الشهر يبدأ من 0، إذن 8 = سبتمبر
+  const now = new Date();
+  const diffMs = now - start;
+  const days = Math.floor(diffMs / (1000 * 60 * 60 * 24));
+  const daysEl = document.getElementById("days");
+  daysEl.textContent = days >= 0 ? days : 0;
+}
+updateDays();
+
+// أزرار فتح المفاجأة
+const openBtn = document.getElementById("open");
+const inside = document.getElementById("inside");
+const moreBtn = document.getElementById("more");
+const lastPanel = document.getElementById("last");
+
+openBtn.addEventListener("click", () => {
+  inside.classList.remove("hidden");
+  openBtn.classList.add("hidden");
+  inside.scrollIntoView({ behavior: "smooth", block: "start" });
+});
+
+moreBtn.addEventListener("click", () => {
+  lastPanel.classList.remove("hidden");
+  moreBtn.classList.add("hidden");
+  lastPanel.scrollIntoView({ behavior: "smooth", block: "center" });
+});
+
+// تأثير القلوب المتساقطة
+const symbols = ["❤️", "💗", "🌹", "✨", "💕"];
+function createFloatingHeart() {
+  const el = document.createElement("span");
+  el.className = "float";
+  el.textContent = symbols[Math.floor(Math.random() * symbols.length)];
+  el.style.left = Math.random() * 100 + "vw";
+  el.style.fontSize = (14 + Math.random() * 14) + "px";
+  const duration = 5 + Math.random() * 6;
+  el.style.animationDuration = duration + "s";
+  document.body.appendChild(el);
+  setTimeout(() => el.remove(), duration * 1000);
+}
+setInterval(createFloatingHeart, 700);
+</script>
+</body>
+</html>
